@@ -9,8 +9,8 @@ const CONFIG = {
 };
 const MSG = "Você acaba de descobrir que este sistema inteiro foi desenvolvido exclusivamente para você.\n\n" +
   "Não existe nenhuma inteligência artificial secreta, nenhuma operação confidencial e nenhum segredo governamental.\n\n" +
-  "Existe apenas alguém que decidiu usar programação para criar algo diferente e tornar seu dia um pouco mais divertido.\n\n" +
-  "Parabéns. Você desbloqueou a classificação máxima:\n\nAMIZADE LENDÁRIA — NÍVEL S+.";
+  "Existe apenas alguém que decidiu usar programação para te parabenizar pelo seu dia e tornar seu dia um pouco mais divertido.\n\n" +
+  "Parabéns pelo seu dia Renato. Que você continue sendo essa pessoa incrível. Você desbloqueou a classificação máxima:\n\nAMIZADE LENDÁRIA — NÍVEL S+.";
 
 /* ========== UTILIDADES E ESTADO ========== */
 const KEY = "nexus.v1";
