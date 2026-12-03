@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NEXUS | Acesso Restrito</title>
+<meta name="description" content="NEXUS: sistema de inteligência digital confidencial.">
+<meta name="theme-color" content="#050b1a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="toasts" role="status" aria-live="polite"></div>
+
+<header id="bar" hidden>
+  <b class="logo">NEXUS</b>
+  <nav aria-label="Módulos">
+    <button type="button" data-go="dash">Central</button>
+    <button type="button" data-go="id">Identidade</button>
+    <button type="button" data-go="mis">Missões</button>
+    <button type="button" data-go="sta">Estatísticas</button>
+    <button type="button" data-go="arc">Arquivo</button>
+  </nav>
+  <div class="tools">
+    <button type="button" id="snd" aria-pressed="false">SOM: OFF</button>
+    <input id="vol" type="range" min="0" max="100" value="40" aria-label="Volume dos efeitos sonoros">
+    <button type="button" id="rst">REINICIAR</button>
+  </div>
+</header>
+
+<main>
+  <section id="s-auth" class="screen" aria-labelledby="t-auth">
+    <div class="panel auth">
+      <h1 class="glow" id="t-auth">NEXUS</h1>
+      <p class="sub center">SISTEMA DE INTELIGÊNCIA DIGITAL</p>
+      <div class="bar boot"><i id="bootbar"></i></div>
+      <pre id="term" class="term"></pre>
+      <form id="authf" hidden autocomplete="off">
+        <label for="code" class="k">CÓDIGO DE ACESSO</label>
+        <input id="code" type="password" required autocapitalize="characters" spellcheck="false" placeholder="••••••••">
+        <button class="btn" type="submit">INICIAR PROTOCOLO</button>
+      </form>
+    </div>
+  </section>
+  <section id="s-dash" class="screen" hidden></section>
+  <section id="s-id" class="screen" hidden></section>
+  <section id="s-mis" class="screen" hidden></section>
+  <section id="s-sta" class="screen" hidden></section>
+  <section id="s-arc" class="screen" hidden></section>
+</main>
+
+<!-- Scripts clássicos (sem módulos ES) para funcionar também abrindo o arquivo direto no navegador -->
+<script src="js/missions.js"></script>
+<script src="js/profile.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
