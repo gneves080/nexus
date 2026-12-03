@@ -1,6 +1,6 @@
 /* NEXUS · profile.js — gerador de identidade fictícia */
 const PROFILE = {
-  prefixes: ["GHOST", "VORTEX", "NOVA", "CIPHER", "PHANTOM", "ZENITH", "RAVEN", "ECHO", "BLAZE", "QUANTUM"],
+  prefixes: ["RENATO", "BOMBOM", "PRETIN DA DANÇA" ],
   classes: ["AGENTE IMPREVISÍVEL", "ESTRATEGISTA CAÓTICO", "HACKER DO BOM HUMOR", "LENDA URBANA EM TEMPO REAL", "MESTRE DA IMPROVISAÇÃO", "ARQUITETO DE RISADAS"],
   skills: [
     "TRANSFORMAR QUALQUER SITUAÇÃO EM ENTRETENIMENTO.",
